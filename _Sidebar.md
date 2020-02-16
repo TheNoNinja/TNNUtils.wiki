@@ -4,5 +4,8 @@
 Classes:
 * [GridClass.cs](https://github.com/TheNoNinja/UnityUtils/wiki/GridClass)
 
+Handlers:
+* [UIKeyLocalizationHandler.cs](https://github.com/TheNoNinja/UnityUtils/wiki/UIKeyLocalizationHandler)
+
 Managers:
 * [LocalizationManager.cs](https://github.com/TheNoNinja/UnityUtils/wiki/LocalizationManager)
