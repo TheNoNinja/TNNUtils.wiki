@@ -5,6 +5,7 @@ This manager can be used to localize strings in your game. If you use it with th
 When you apply this manager to a game object you have multiple settings you can apply.
 ```CS
 int currentLanguageID; // You can set the default language with this or read the current language when in play mode
+
 List<TextAsset> languaegFiles; // A list with XML files containing localization strings
 ```
 ## Example of use
@@ -24,5 +25,26 @@ private void Update(){
 ```
 ## Example XML language file
 ```XML
+<?xml version="1.0" encoding="utf-8"?>
+<Language LANG="english" ID="0">
+  <text key="UI_TITILESCREEN_TITLE">My Awesome Game</text>
+  <text key="UI_TITILESCREEN_START">Start Game</text>
+  <text key="UI_TITILESCREEN_EXIT">Exit</text>
+  <text key="EXAMPLE_KEY">This is an exapmle</text>
+</Language>
+```
+## Public methods
+```CS
+// Get text from key
+public string GetText(string key){}
 
+// Change locale
+public void ChangeLocale(string languageString){}
+public void ChangeLocale(int languageID){}
+
+// Locale changed callback 
+public event EventHandler<LocaleChangedEventArgs> LocaleChanged;
+
+// Local changed event args
+public class LocaleChangedEventArgs{}
 ```
